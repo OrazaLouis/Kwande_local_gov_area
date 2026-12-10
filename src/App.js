@@ -9,11 +9,19 @@ import Tourism from './components/Tourism.jsx';
 import TraditionalRulers from './components/TraditionalRulers.jsx';
 
 function App() {
-  const [currentPage, setCurrentPage] = useState(window.location.hash.slice(1));
+  const getCurrentPage = () => {
+    const hashPage = window.location.hash.slice(1);
+    if (hashPage) return hashPage;
+
+    const pathPage = window.location.pathname.split('/').filter(Boolean).pop();
+    return pathPage || 'home';
+  };
+
+  const [currentPage, setCurrentPage] = useState(getCurrentPage);
 
   useEffect(() => {
     const handleHashChange = () => {
-      setCurrentPage(window.location.hash.slice(1));
+      setCurrentPage(getCurrentPage());
     };
 
     window.addEventListener('hashchange', handleHashChange);

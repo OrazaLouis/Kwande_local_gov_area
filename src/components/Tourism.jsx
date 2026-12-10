@@ -1,4 +1,6 @@
 function Tourism() {
+  const imageBase = `${process.env.PUBLIC_URL}/assets/images`;
+
   return (
     <main>
       <section className="page-hero">
@@ -16,10 +18,10 @@ function Tourism() {
 
       <section aria-label="Ranch tourist site photos">
         <div className="tourist-gallery">
-          <img src="/assets/images/ranch1.jpg" alt="Kwande LGA ranch tourist site, photo 1" />
-          <img src="/assets/images/ranch2.jpg" alt="Kwande LGA ranch tourist site, photo 2" />
-          <img src="/assets/images/ranch3.jpg" alt="Kwande LGA ranch tourist site, photo 3" />
-          <img src="/assets/images/ranch4.jpg" alt="Kwande LGA ranch tourist site, photo 4" />
+          <img src={`${imageBase}/ranch1.jpg`} alt="Ikyogen ranch landscape in Kwande LGA" loading="lazy" />
+          <img src={`${imageBase}/ranch2.jpg`} alt="Ikyogen hills and surrounding landscape" loading="lazy" />
+          <img src={`${imageBase}/ranch3.jpg`} alt="Ikyogen tourist destination in Kwande LGA" loading="lazy" />
+          <img src={`${imageBase}/ranch4.jpg`} alt="Rock formation near Ikyogen" loading="lazy" />
         </div>
       </section>
 
