@@ -86,11 +86,11 @@ function PastChairmenAndReps() {
         <article className="chairman-record">
           <img
             className="chairman-photo"
-            src="/assets/images/adzer.jpeg"
-            alt="Hon. Boniface Adzer Ukende"
+            src={`${process.env.PUBLIC_URL}/assets/images/adzer.jpeg`}
+            alt="Hon. Boniface Azer Ukende"
           />
           <div className="chairman-details">
-            <h4>Hon. Boniface Adzer Ukende</h4>
+            <h4>Hon. Boniface Azer Ukende</h4>
             <span className="chairman-tenure">1997</span>
           </div>
         </article>
