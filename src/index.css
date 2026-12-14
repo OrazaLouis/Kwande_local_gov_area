@@ -1479,10 +1479,30 @@
       .culture-content {
         padding: 2rem 1.25rem;
         border-radius: 10px;
+        margin-inline: 0;
       }
 
       .culture-content h2 {
         font-size: 1.55rem;
+        line-height: 1.25;
+        margin-bottom: 1.5rem;
+      }
+
+      .culture-content h3 {
+        margin-top: 1.75rem;
+        font-size: 1.18rem;
+        line-height: 1.35;
+      }
+
+      .culture-content p {
+        text-align: center;
+        font-size: 0.98rem;
+        line-height: 1.75;
+  
+      }
+
+      .culture-content em {
+        white-space: normal;
       }
 
       section {
@@ -1523,6 +1543,54 @@
     @media (max-width: 480px) {
       .welcome-to-kwande {
         padding-bottom: 2rem;
+      }
+
+      .page-hero {
+        padding-inline: max(1rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-left));
+      }
+
+      .page-hero h2 {
+        font-size: clamp(1.55rem, 7vw, 1.9rem);
+      }
+
+      .page-hero p {
+        font-size: 0.95rem;
+        line-height: 1.65;
+      }
+
+      .culture-content {
+        width: 100%;
+        padding: 1.5rem 1rem;
+        border-radius: 8px;
+      }
+
+      .culture-content h2 {
+        font-size: 1.35rem;
+      }
+
+      .culture-content h3 {
+        margin-top: 1.5rem;
+        padding-left: 0.55rem;
+        font-size: 1.08rem;
+      }
+
+      .culture-content p {
+        margin-bottom: 0.85rem;
+        font-size: 0.94rem;
+        line-height: 1.7;
+      }
+
+      .appointees-back {
+        padding-inline: 1rem;
+      }
+
+      .appointees-back .btn {
+        width: 100%;
+        max-width: 320px;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
       }
 
       .brand {
@@ -1587,6 +1655,18 @@
         height: 36px;
       }
 
+      .culture-content {
+        padding-inline: 0.85rem;
+      }
+
+      .culture-content h2 {
+        font-size: 1.22rem;
+      }
+
+      .culture-content p {
+        font-size: 0.92rem;
+      }
+
       .brand h1 {
         font-size: 0.9rem;
       }
@@ -1617,6 +1697,20 @@
 
       .welcome-to-kwande {
         padding-bottom: 1.5rem;
+      }
+
+      .page-hero {
+        padding-top: 1.75rem;
+        padding-bottom: 1.75rem;
+      }
+
+      .culture-content {
+        max-width: 860px;
+        padding: 2rem;
+      }
+
+      .culture-content h2 {
+        font-size: 1.55rem;
       }
     }
 
