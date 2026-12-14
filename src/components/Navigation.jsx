@@ -61,7 +61,8 @@ function Navigation() {
           <img src="/assets/icons/kwande%20icon.jpeg" alt="" />
         </a>
         <div className="brand-copy">
-          <h1>KWANDE</h1>
+          <h1>KWANDE LGA</h1>
+          <h4>Benue State, Nigeria</h4>
         </div>
       </div>
       <div className="nav-menu">
@@ -106,7 +107,7 @@ function Navigation() {
               <a href="#legislative-council">Legislative Council</a>
               <a href="#technical-advisers">Chief Technical Advisers</a>
               <a href="#management-team">Management Team</a>
-              <a href="political-appointees.html">Political Appointees</a>
+              <a href="#political-appointees">Political Appointees</a>
               <a href="#past-chairmen">Past Chairmen/House of Reps</a>
             </div>
           </details>
@@ -115,7 +116,7 @@ function Navigation() {
             <div className="dropdown-menu">
               <a href="historical-background.html">Historical Background</a>
               <a href="#people-culture">People, Arts &amp; Culture</a>
-              <a href="#traditional-rulers">Traditional Rulers</a>
+              <a href="#traditional-rulers">Traditional Council</a>
               <a href="#mining">Mining</a>
               <a href="#markets">Markets</a>
               <a href="#tourism">Tourist Sites</a>

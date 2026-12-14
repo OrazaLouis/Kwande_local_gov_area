@@ -7,6 +7,8 @@ import Navigation from './components/Navigation.jsx';
 import PastChairmenAndReps from './components/past_chairmen_reps.jsx';
 import Tourism from './components/Tourism.jsx';
 import TraditionalRulers from './components/TraditionalRulers.jsx';
+import ReportIssue from './components/ReportIssue.jsx';
+import PeopleArtAndCulture from './components/peopleArtAndCulture.jsx';
 
 function App() {
   const getCurrentPage = () => {
@@ -39,6 +41,12 @@ function App() {
         <PastChairmenAndReps />
       ) : currentPage === 'tourism' ? (
         <Tourism />
+      ) : currentPage === 'people-culture' ? (
+        <PeopleArtAndCulture />
+      ) : currentPage === 'contact' ? (
+        <ReportIssue />
+      ) : currentPage === 'political-appointees' || currentPage === 'political-appointees.html' ? (
+        null
       ) : (
         <Header />
       )}

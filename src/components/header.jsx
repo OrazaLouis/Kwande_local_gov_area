@@ -23,9 +23,7 @@ function Header() {
 
         <div className="chairman-card">
           <img className="chairman-portrait" src="/assets/images/rita.jpeg" alt="Hon. Mrs. Rita Nguungwan Iortsor" />
-          <h4>Hon. Mrs. Rita Nguungwan Iortsor</h4>
-          <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', marginBottom: '0.75rem' }}>Executive Chairman, Kwande LGA</p>
-          <p style={{ fontSize: '0.85rem', fontStyle: 'italic' }}>"Committed to agricultural revitalization, rural road access, peacebuilding, and accountable service delivery from Adikpo to the border communities."</p>
+          <a href="#past-chairmen" className="btn chairman-profile-btn">Read the Chairman's Profile</a>
         </div>
       </div>
       <div
@@ -55,115 +53,102 @@ function Header() {
       </div>
 
       <section id="wards">
-        <div className="section-header">
-          <h3>Administrative Structure: 15 Wards &amp; 16 Districts</h3>
-          <p className="historic">Organized across Kwande's four historic clans—Nanev, Ikyurav-Ya, Turan, and Shangev-Ya.</p>
-        </div>
-
-        <div className="grid-2 clan-grid">
-
-          <div className="card clan-card">
-            <span className="clan-badge">NANEV CLAN</span>
-            <h4>Adikpo &amp; Nanev Axis</h4>
-            <ul className="ward-list">
-              <li><strong>Adikpo Township Ward</strong> <span>District: Nanev (HQ)</span></li>
-              <li><strong>Usar Ward</strong> <span>District: Nanev</span></li>
-              <li><strong>Mbayoo Ward</strong> <span>District: Nanev</span></li>
-              <li><strong>Mbagba / Mbaikyan Ward</strong> <span>District: Nanev</span></li>
-            </ul>
+        <div className="administrative-structure">
+          <div className="administrative-title">
+            <span aria-hidden="true"></span>
+            <h4>Administrative Structure of Kwande LGA</h4>
+            <span aria-hidden="true"></span>
           </div>
 
-          <div className="card clan-card">
-            <span className="clan-badge">IKYURAV-YA CLAN</span>
-            <h4>Ikyurav-Ya Axis</h4>
-            <ul className="ward-list">
-              <li><strong>Liev I Ward</strong> <span>District: Ikyurav-Ya</span></li>
-              <li><strong>Liev II Ward</strong> <span>District: Ikyurav-Ya</span></li>
-              <li><strong>Menev Ward</strong> <span>District: Ikyurav-Ya</span></li>
-            </ul>
+          <div className="administrative-summary">
+            15 Political Wards <b>•</b> 16 Districts <b>•</b> 4 Traditional Clans
           </div>
 
-          <div className="card clan-card">
-            <span className="clan-badge">TURAN CLAN</span>
-            <h4>Turan Axis</h4>
-            <ul className="ward-list">
-              <li><strong>Kumakwagh</strong> <span>District: Turan</span></li>
-              <li><strong>Mbadura</strong> <span>District: Turan</span></li>
-              <li><strong>Mbaikyor(Barakur &amp; Mkomon)</strong> <span>District: Turan</span></li>
-              <li><strong>Moon</strong> <span>District: Turan</span></li>
-              <li><strong>Yaav</strong> <span>District: Turan</span></li>
-            </ul>
+          <div className="clan-layout">
+            <article className="administrative-clan">
+              <h5>NANEV CLAN</h5>
+              <div className="ward-count">4 Wards</div>
+              <p className="clan-axis"><span aria-hidden="true"></span> Nanev Axis</p>
+              <div className="political-wards">Political Wards</div>
+              <ul>
+                <li>Adikpo Township Ward</li>
+                <li>Usar Ward</li>
+                <li>Mbayoo Ward</li>
+                <li>Mbagba / Mbaikyan Ward</li>
+              </ul>
+            </article>
+
+            <article className="administrative-clan">
+              <h5>IKYURAV-YA CLAN</h5>
+              <div className="ward-count">3 Wards</div>
+              <p className="clan-axis"><span aria-hidden="true"></span> Ikyurav-Ya Axis</p>
+              <div className="political-wards">Political Wards</div>
+              <ul>
+                <li>Liev I Ward</li>
+                <li>Liev II Ward</li>
+                <li>Menev Ward</li>
+              </ul>
+            </article>
+
+            <article className="administrative-clan">
+              <h5>TURAN CLAN</h5>
+              <div className="ward-count">5 Wards</div>
+              <p className="clan-axis"><span aria-hidden="true"></span> Turan Axis</p>
+              <div className="political-wards">Political Wards</div>
+              <ul>
+                <li>Kumakwagh</li>
+                <li>Mbadura</li>
+                <li>Mbaikyor</li>
+                <li>Moon</li>
+                <li>Yaav</li>
+              </ul>
+            </article>
+
+            <article className="administrative-clan">
+              <h5>SHANGEV-YA CLAN</h5>
+              <div className="ward-count">3 Wards</div>
+              <p className="clan-axis"><span aria-hidden="true"></span> Shangev-Ya Axis</p>
+              <div className="political-wards">Political Wards</div>
+              <ul>
+                <li>Mbaketsa</li>
+                <li>Tondov I</li>
+                <li>Tondov II</li>
+              </ul>
+            </article>
           </div>
 
-          <div className="card clan-card">
-            <span className="clan-badge"> SHANGEV YA</span>
-            <h4>Shangev ya Axis</h4>
-            <ul className="ward-list">
-              <li><strong>Mbaketsa</strong> <span>District: Shangev ya</span></li>
-              <li><strong>Tondov I</strong> <span>District: Shangev ya</span></li>
-              <li><strong>Tondov II</strong> <span>District: Shangev ya</span></li>
-
-
-            </ul>
-
-          </div>
-        </div>
-      </section>
-
-      <section
-        className="contact-section"
-        style={{ '--contact-image': `url("${process.env.PUBLIC_URL}/assets/images/hill.jpeg")` }}
-        id="contact"
-      >
-        <div className="contact-card">
-          <div className="contact-heading">
-            <p className="contact-eyebrow">KWANDE LOCAL GOVERNMENT</p>
-            <h3>Report an Issue</h3>
-            <p>Submit a complaint or concern to the council. Choose Contact the Council to open the form.</p>
-          </div>
-          <div className="contact-actions">
-            <a className="btn btn-outline" href="#home">Back to Home</a>
-            <details className="contact-details">
-              <summary className="btn">Contact the Council</summary>
-              <div className="contact-form-panel">
-                <div className="contact-form-intro">
-                  <h4>Get in touch with us</h4>
-                  <p>Contact Kwande Local Government Council at the Adikpo Secretariat. Fill in the form and the council can follow up with you.</p>
-                </div>
-                <form className="contact-form">
-                  <div className="contact-field">
-                    <label htmlFor="contact-name">Full name</label>
-                    <input type="text" id="contact-name" name="name" autoComplete="name" placeholder="Your full name" required />
-                  </div>
-                  <div className="contact-field">
-                    <label htmlFor="contact-phone">Phone number</label>
-                    <input type="tel" id="contact-phone" name="phone" autoComplete="tel" placeholder="Your phone number" required />
-                  </div>
-                  <div className="contact-field">
-                    <label htmlFor="contact-email">Email address</label>
-                    <input type="email" id="contact-email" name="email" autoComplete="email" placeholder="you@example.com" />
-                  </div>
-                  <div className="contact-field">
-                    <label htmlFor="contact-subject">Subject</label>
-                    <select id="contact-subject" name="subject" defaultValue="" required>
-                      <option value="" disabled>Select a subject</option>
-                      <option value="complaint">Complaint or report an issue</option>
-                      <option value="council-enquiry">Council enquiry</option>
-                      <option value="information">Request for information</option>
-                      <option value="other">Other</option>
-                    </select>
-                  </div>
-                  <div className="contact-field contact-field-wide">
-                    <label htmlFor="contact-message">Your message</label>
-                    <textarea id="contact-message" name="message" rows="5" placeholder="How can the council help you?" required></textarea>
-                  </div>
-                  <button className="btn contact-submit" type="button" disabled aria-describedby="contact-delivery-note">Send message</button>
-                </form>
-              </div>
-            </details>
+          <div className="district-panel">
+            <h5>The 16 Districts of Kwande LGA</h5>
+            <div className="district-grid">
+              <ul>
+                <li>Adikpo District</li>
+                <li>Usar District</li>
+                <li>Mbayoo District</li>
+                <li>Mbagba District</li>
+              </ul>
+              <ul>
+                <li>Liev I District</li>
+                <li>Liev II District</li>
+                <li>Menev District</li>
+                <li>Kumakwagh District</li>
+              </ul>
+              <ul>
+                <li>Mbadura District</li>
+                <li>Mbaikyor District</li>
+                <li>Moon District</li>
+                <li>Yaav District</li>
+              </ul>
+              <ul>
+                <li>Mbaketsa District</li>
+                <li>Tondov I District</li>
+                <li>Tondov II District</li>
+                <li>Shangev-Ya District</li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
+
     </>
   )
 }
